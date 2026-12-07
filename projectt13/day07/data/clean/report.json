@@ -1,0 +1,13 @@
+{
+    "input": 100500,
+    "clean": 97500,
+    "duplicates": 483,
+    "quarantine": 2517,
+    "reasons": {
+        "missing_sale_id": 0,
+        "invalid_date": 503,
+        "invalid_quantity": 501,
+        "invalid_price": 1009,
+        "invalid_status": 504
+    }
+}
